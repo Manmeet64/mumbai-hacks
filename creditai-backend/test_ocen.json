@@ -1,0 +1,15 @@
+{
+  "borrowerName": "Raju Sharma",
+  "borrowerMobile": "+919876543210",
+  "classifiedTransactions": [
+    {"id": "TX001", "merchant": "D-MART", "amount": 2500, "classification": "BUSINESS_EXPENSE"},
+    {"id": "TX002", "merchant": "PhonePe Payment", "amount": 500, "classification": "BUSINESS_REVENUE"},
+    {"id": "TX003", "merchant": "Netflix", "amount": 199, "classification": "PERSONAL_EXPENSE"}
+  ],
+  "riskProfile": {
+    "tier": "TIER_2",
+    "interestRate": 18,
+    "eligibleAmount": 60000
+  },
+  "loanAmount": 60000
+}
